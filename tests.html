@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SAFE Dilution Simulator Tests</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="tests-page">
+    <main class="tests-shell panel">
+      <p class="eyebrow">Browser Self-Test Harness</p>
+      <h1>SAFE Dilution Simulator checks</h1>
+      <p class="hero-text">
+        These tests import the browser calculator directly and validate the main
+        dilution scenarios plus edge cases.
+      </p>
+      <div class="hero-actions">
+        <button id="run-tests" class="button button-primary" type="button">
+          Run tests again
+        </button>
+        <a class="button button-link" href="./index.html">Open simulator</a>
+      </div>
+      <div id="test-summary" class="test-summary"></div>
+      <div id="test-results" class="test-results"></div>
+    </main>
+
+    <script type="module" src="./src/tests.js"></script>
+  </body>
+</html>

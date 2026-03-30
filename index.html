@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SAFE Dilution Simulator</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="backdrop backdrop-a"></div>
+    <div class="backdrop backdrop-b"></div>
+    <main class="shell">
+      <header class="hero panel">
+        <div class="hero-copy">
+          <p class="eyebrow">SAFE / DILUTION</p>
+          <h1>Price the round. See the dilution.</h1>
+          <p class="hero-text">
+            Model SAFEs, priced bridges, pool top-ups, and the lead check.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <button id="copy-link" class="button button-primary" type="button">
+            Copy Link
+          </button>
+          <button id="duplicate-scenario" class="button" type="button">
+            Clone
+          </button>
+          <button id="reset-scenario" class="button" type="button">
+            Reset
+          </button>
+          <a class="button button-link" href="./tests.html">Tests</a>
+        </div>
+      </header>
+
+      <section class="preset-band panel">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">PRESETS</p>
+            <h2>Three baseline cases.</h2>
+          </div>
+        </div>
+        <div class="scenario-badge-row">
+          <div id="scenario-badge" class="scenario-badge"></div>
+        </div>
+        <div id="preset-strip" class="preset-strip"></div>
+        <div id="scenario-summary" class="scenario-summary-slot"></div>
+      </section>
+
+      <div class="layout">
+        <aside class="panel controls-panel">
+          <div id="controls-root"></div>
+        </aside>
+      </div>
+
+      <section class="panel results-panel">
+        <div id="status-root"></div>
+        <div id="results-root"></div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
